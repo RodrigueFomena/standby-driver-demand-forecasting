@@ -1,6 +1,6 @@
 # Standby Driver Demand Forecasting · Case Study (CRISP-DM)
 
-Case study · Module *Model Engineering (DLMDWME01)* · M.Sc. Data Science · IU International University of Applied Sciences (2026)
+Case study · Module *Model Engineering* · M.Sc. Data Science · IU International University of Applied Sciences (2026)
 
 > *Original title (German):* Automatisierung des Bereitschaftsdienstplans für Einsatzfahrer mithilfe eines Vorhersagemodells
 
@@ -65,7 +65,7 @@ standby-driver-demand-forecasting/
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/standby-driver-demand-forecasting.git
+git clone https://github.com/<RodrigueFomena>/standby-driver-demand-forecasting.git
 cd standby-driver-demand-forecasting
 pip install -r requirements.txt
 # copy sickness_table.csv into data/
