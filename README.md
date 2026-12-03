@@ -83,4 +83,4 @@ Python · pandas · NumPy · scikit-learn · XGBoost · SHAP · Matplotlib · se
 ## Author
 
 **Rodrigue Ndountio Fomena** · M.Sc. Data Science · M.Sc. Geosciences
-[LinkedIn](https://www.linkedin.com/in/rodrigue-ndountio-fomena-26895428/)
+[LinkedIn](https://www.linkedin.com/in/rodrigue-ndountio-fomena/)
